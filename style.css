@@ -1,0 +1,88 @@
+*{
+    box-sizing:border-box;
+}
+body{
+    margin: 15px;
+}
+main{
+    margin: 20px;
+}
+h1{
+    text-align: center;
+}
+.navbar ul{
+    list-style-type: none;
+    background-color:hsl(0, 0%, 25%);
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+}
+.navbar a{
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+}
+.navbar a:hover{
+    background-color: hsl(0, 0%, 10%);
+}
+.navbar li{
+    float: left;
+}
+#img1{
+    float: left;
+    margin-right:10px;
+}
+header{
+    background-color:rgb(177, 25, 2);
+    text-align:center;
+    padding:20 px;
+}
+aside{
+    float:right;
+    width:20%;
+    padding:10px;
+    border-style:double;
+}
+section{
+    float:left;
+    width:80%;
+}
+.species-grid{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); /* 4 columns x 2 rows for 8 cards */
+    gap: 5px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+.card{
+    background: hsl(6, 16%, 77%);
+    border: 1px solid #000000;
+    border-radius: 8px;
+}
+.image-pair{
+    display: flex;
+    gap: 1rem;
+    max-width: 100%;
+}
+.image-pair img{
+    flex: 1 1 0;
+    min-width: 0;
+    max-width: 100%;
+    height: auto;
+}
+.text-pair{
+    display: flex;
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.text-pair section{
+    flex: 1 1 0;
+    min-width: 0;
+}
+.text-pair dd{
+    margin: 0.25rem 0 0 1rem;
+}
